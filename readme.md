@@ -14,7 +14,7 @@
 Proje_Teslim/
 ├── ieee_bildiri_nimet.pdf                  # 6 sayfalık IEEE konferans formatında bilimsel bildiri
 ├── poster_50x70_nimet.pdf                  # Baskıya hazır 50 × 70 cm bilimsel bildiri özeti posteri
-├── README.md                               # Kurulum ve deney tekrarlama yönergesi (bu dosya)
+├── readme.md                               # Kurulum ve deney tekrarlama yönergesi (bu dosya)
 ├── lab_dosyalari/                          # GNS3 proje dosyaları (.gns3)
 ├── pcapng_kayitlari/
 │   ├── statik_test1.pcapng                 # Senaryo 1 (Statik) Wireshark paket kaydı
