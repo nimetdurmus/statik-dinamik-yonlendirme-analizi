@@ -1,0 +1,4 @@
+﻿Protokol,Kayit_Suresi_sn,Gonderilen_Paket,Basarili_Paket,Kayip_Paket,Paket_Kaybi_Yuzde,Iletim_Basarisi_Yuzde,Yakinsama_Suresi_sn,Ort_RTT_Ana_Yol_ms,Ort_RTT_Yedek_Yol_ms,Kontrol_Paket_Sayisi,Kontrol_Trafigi_Bayt,TTL_Gecisi
+Statik,117.19,101,66,35,34.65,65.35,Yakinsama Yok,0.79,,0,0,62 -> Yok
+RIPv2,95.97,74,67,7,9.46,90.54,10.02,0.91,1.21,7,742,62 -> 61
+OSPF,150.01,105,105,0,0.0,100.0,1.0,0.97,0.99,16,1248,62 -> 61
